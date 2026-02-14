@@ -1,0 +1,135 @@
+ h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 50px;
+    margin-bottom: 30px;
+    text-shadow: 0 0 10px #fff, 0 0 20px #244baf;
+        }
+
+.main_text {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+        }
+
+.main_td{text-align:right; 
+    font-family:cursive; 
+    font-size: 20px;
+}
+
+.code_input {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+        }
+
+input[type="text"] {
+    padding: 10px 15px;
+    border-radius: 50px;
+    border: 2px solid #fff;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 16px;
+    outline: none;
+    width: 200px;
+    transition: all 0.3s ease;
+        }
+
+input[type="text"]::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+    }
+
+input[type="text"]:focus {
+    border-color: #244baf;
+    box-shadow: 0 0 10px #244baf;
+        }
+
+        
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: linear-gradient(135deg, #07245f, #2a76a5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+        }
+
+.container {
+    max-width: 600px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    animation: fadeIn 2s ease forwards;
+        }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.valentine_card {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 30px 40px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    color: white;
+    text-align: left;
+    line-height: 1.6;
+    font-size: 18px;
+    animation: fadeIn 2s ease forwards;
+}
+
+
+
+.valentines_body{
+    background-image: url('8312040.jpg');
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    overflow-x: hidden;
+}
+
+button {
+    background: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    padding: 12px 30px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: all 0.3s ease;
+        }
+
+
+button:hover {
+    background: white;
+    color: #07245f;
+    transform: scale(1.05);
+        }
+
+#errorMsg {
+    margin-top: 15px;
+    color: #ff6b6b;
+    font-weight: bold;
+        }
+
+.shake {
+    animation: shake 0.5s;
+        }
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+        }

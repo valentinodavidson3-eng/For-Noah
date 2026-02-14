@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link href="For_all_pages.css" rel="stylesheet" type="text/css">
+<body>
+    <div class="container">
+        <h1>Welcome Noah! 💙</h1>
+        <p class="main_text">
+            So… you made it here 👀<br>
+            This isn’t just a website.<br>
+            It’s a challenge.<br><br>
+            Somewhere hidden in the recent messages are clues for a code.<br>
+            Find it. Enter it.<br>
+            Let’s see how clever you really are! 💌
+        </p>
+
+        <div class="code_input">
+            <input type="text" id="codeInput" placeholder="Enter code here">
+            <button onclick="checkCode()">Unlock</button>
+        </div>
+        <p id="errorMsg"></p>
+    </div>
+
+    <script>
+        function checkCode() {
+            let secret = atob("OTYwMDc0NjQ5");
+            let code = document.getElementById("codeInput").value;
+            let container = document.querySelector(".container");
+
+            if (code === secret) {
+                window.location.href = "Valentines.html";
+            } else if (code !== "") {
+                container.classList.add("shake");
+                setTimeout(() => container.classList.remove("shake"), 500);
+
+                document.getElementById("errorMsg").textContent = "Wrong code babe TT";
+            }
+        }
+    </script>
+</body>
+</html>
